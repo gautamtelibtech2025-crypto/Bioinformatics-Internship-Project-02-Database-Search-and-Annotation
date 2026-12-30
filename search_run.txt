@@ -1,0 +1,9 @@
+UTC run recorded: 2026-12-30T16:01:33.953522+00:00
+RID: KAAMNNEH016
+Query file: query_mt_cyb.fasta
+PROGRAM: blastn
+DATABASE: core_nt
+MEGABLAST: on
+EXPECT: 1e-10
+HITLIST_SIZE: 20
+Result file: blast_results.txt

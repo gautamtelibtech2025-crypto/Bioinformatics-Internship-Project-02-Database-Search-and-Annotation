@@ -1,0 +1,3 @@
+# Preserve whitespace in public records and the raw BLAST response.
+query_mt_cyb.fasta -whitespace
+blast_results.txt -whitespace
